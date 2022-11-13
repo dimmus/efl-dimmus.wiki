@@ -1,6 +1,4 @@
-# Components
-
-**Ecore:**
+# Ecore
 
 *BSD 2-Clause license*
 
@@ -10,7 +8,7 @@ timing sources (the system clock, file descriptors, system signals),
 and producing an event queue, walking that queue and dispatching
 events to appropriate callbacks.
 
-**Ecore Audio:**
+# Ecore Audio
 
 *BSD 2-Clause license*
 
@@ -19,14 +17,14 @@ pulse audio underneath to handle mixing and policies. The API for this
 should not be considered stable right now because it relies on EO and
 EO is not considered finalized yet.
 
-**Ecore Cocoa:**
+# Ecore Cocoa
 
 *BSD 2-Clause license*
 
 This provides wrappers/abstractions around Max OS-X Cocoa APIs to help
 Mac porting.
 
-**Ecore Con:**
+# Ecore Con
 
 *BSD 2-Clause license*
 
@@ -39,7 +37,7 @@ verification, CURL wrapping for HTTP connection usage (GETs, POSTs
 etc.), asynchronous DNS lookups and provides the ability to also be a
 server, not just a client, with the same event-based API.
 
-**Ecore Evas:**
+# Ecore Evas
 
 *BSD 2-Clause license*
 
@@ -50,7 +48,7 @@ input events (Keyboard, Mouse, Multi-touch) into Evas, which then
 selects the target object and calls the callbacks. It also provides
 wrappers/glue for manipulating the Window/Surface.
 
-**Ecore Fb:**
+# Ecore Fb
 
 *BSD 2-Clause license*
 
@@ -58,7 +56,7 @@ This provides virtual terminal allocation, access and handling,
 frame buffer information, raw input handling for keyboard, mouse and
 touch (via tslib).
 
-**Ecore File:**
+# Ecore File
 
 *BSD 2-Clause license*
 
@@ -66,7 +64,7 @@ This provides file access convenience APIs for doing simple file
 operations like renames, copies, listing directories and more. It also
 supports file change monitoring and URL downloads.
 
-**Ecore IMF:**
+# Ecore IMF
 
 *BSD 2-Clause license*
 
@@ -74,21 +72,21 @@ This is an input method abstraction framework to allow EFL to talk to
 things like SCIM, IBus, Wayland and XIM. This allows for complex text
 entry in languages such as Chinese, Japanese and Korean.
 
-**Ecore IMF Evas:**
+# Ecore IMF Evas
 
 *BSD 2-Clause license*
 
 This library glues Input method support from Ecore IMF and Evas
 together.
 
-**Ecore Input:**
+# Ecore Input
 
 *BSD 2-Clause license*
 
 This acts as a generic input layer where multiple display systems can
 post events in the same format to the event queue.
 
-**Ecore Input Evas:**
+# Ecore Input Evas
 
 *BSD 2-Clause license*
 
@@ -96,7 +94,7 @@ This Routes events from Ecore Input into a given Evas canvas which
 will then route the event further to the destination object and
 callbacks.
 
-**Ecore IPC:**
+# Ecore IPC
 
 *BSD 2-Clause license*
 
@@ -107,7 +105,7 @@ go as a single IPC message, regardless of payload data size. The
 entire API is event based almost exactly like Ecore Con and thus it
 supports all the transport layers Ecore Con supports.
 
-**Ecore SDL:**
+# Ecore SDL
 
 *BSD 2-Clause license*
 
@@ -115,21 +113,21 @@ This acts as a wrapper/glue around SDL to handle SDL Windows as well
 as input events from SDL and tie them to the Ecore main-loop and event
 queue.
 
-**Ecore Wayland:**
+# Ecore Wayland
 
 *BSD 2-Clause license*
 
 This is a glue/wrapper library to interface EFL to Wayland libraries
 to tie them into the Ecore main-loop and event queue.
 
-**Ecore Win32:**
+# Ecore Win32
 
 *BSD 2-Clause license*
 
 This acts as glue/wrapper around Windows Win32 APIs to tie them into
 the Ecore main-loop and event queue.
 
-**Ecore X:**
+# Ecore X
 
 *BSD 2-Clause license*
 
@@ -137,7 +135,7 @@ This is a library to wrap/deal with Xlib make dealing with X11 less painful
 and less footwork as well as being glue to tie these into the Ecore main-loop
 and event queue.
 
-**Edje:**
+# Edje
 
 *BSD 2-Clause license* (except the epp binary which is GPLv2)
 
@@ -151,7 +149,7 @@ data files managed by Eet). These "edj" files are fully portable and
 can work on any OS/Architecture just like a JPEG or PNG might be
 portable.
 
-**Eet:**
+# Eet
 
 *BSD 2-Clause license*
 
@@ -168,21 +166,21 @@ Terminology. It supports encryption of data too via SSL, signing of
 files, as well as various compression techniques. It also supports
 encoding and decoding of image data in lossless or lossy form.
 
-**Eeze:**
+# Eeze
 
 *BSD 2-Clause license*
 
 This library acts as an abstraction to discovering hardware interfaces
 for sensors as well as removable media and much more.
 
-**EFL:**
+# EFL
 
 *BSD 2-Clause license*
 
 This is just some core common header data like a common version number
 for EFL and how to expose the EO API.
 
-**Efreet:**
+# Efreet
 
 *BSD 2-Clause license*
 
@@ -192,7 +190,7 @@ a central daemon to handle monitoring for changes that the library
 talks to, and the daemon handles updating local cache files the
 library reads.
 
-**Eina:**
+# Eina
 
 *LGPL v2 license*
 
@@ -203,13 +201,13 @@ memory pools, copy-on-write segments, iterators, matrices, general
 data models, red/black trees, quad-trees, a simple SAX XML parser and
 more.
 
-**EIO:**
+# EIO
 
 *LGPL v2 license*
 
 This is an asynchronous I/O library for doing disk I/O without blocking.
 
-**ElDBus:**
+# ElDBus
 
 *LGPL v2 license*
 
@@ -217,7 +215,7 @@ This is a DBus access library to allow you to create DBus services as
 well as clients. This glues in DBus into the main-loop so all access is
 asynchronous.
 
-**Embryo:**
+# Embryo
 
 *Small license (same as ZLib license)*
 
@@ -227,7 +225,7 @@ original source from the Pawn/Small Language but has been made
 portable (endianness issues fixed) and 64bit issues fixed, with the
 runtime library being refactored to be extremely small.
 
-**Emotion:**
+# Emotion
 
 *BSD 2-Clause license*
 
@@ -237,7 +235,7 @@ that will display the playback for you as the video plays, as well as
 providing higher level controls to seek, play, pause and query the stream
 regardless of the back-end used.
 
-**EO:**
+# EO
 
 *BSD 2-Clause license*
 
@@ -250,7 +248,7 @@ strong and weak references, auto-deletion of child objects, unifies
 callback handling with a single path, and also abstracts object
 pointers to be indirect table lookups for increased safety at runtime.
 
-**EPhysics:**
+# EPhysics
 
 *BSD 2-Clause license*
 
@@ -259,7 +257,7 @@ allowing for it to be linked directly with Evas objects and control
 their behavior as if they were real physical objects. This is now
 disabled by default as it's rarely if ever used by anything.
 
-**Ethumb:**
+# Ethumb
 
 *LGPL v2 license*
 
@@ -268,7 +266,7 @@ the thumbnail daemon itself. Ethumb Client talks with Ethumb to pass
 off thumbnail generation to a central location to be done
 asynchronously.
 
-**Ethumb Client:**
+# Ethumb Client
 
 *LGPL v2 license*
 
@@ -276,7 +274,7 @@ This is the client-side part of Ethumb that provides an API for
 clients to request the Ethumb thumbnailer to generate or find cached
 thumbnails of files.
 
-**Evas:**
+# Evas
 
 *BSD 2-Clause license*
 
@@ -287,7 +285,7 @@ display systems like X11, Windows, Wayland, Frame-buffer etc. and via
 many rendering APIs like OpenGL, OpenGL-ES 2, and pure software
 implementations that are fast and accurate.
 
-**Evil:**
+# Evil
 
 *BSD 2-Clause license*
 
